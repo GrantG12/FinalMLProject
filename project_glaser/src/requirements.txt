@@ -1,0 +1,9 @@
+numpy
+pandas
+pyarrow
+scipy
+scikit-learn==1.9.1
+xgboost==3.0.5
+matplotlib
+seaborn
+jupyter
